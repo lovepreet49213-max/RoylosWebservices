@@ -72,10 +72,10 @@ export default function Contact() {
           <h4 className="font-semibold text-gray-900">Email</h4>
 
           <a
-            href="mailto:demo@gmail.com"
+            href="mailto:roylosinfo@gmail.com"
             className="text-gray-500 mt-2 block hover:text-blue-600 transition"
           >
-            demo@gmail.com
+            roylosinfo@gmail.com
           </a>
 
         </div>

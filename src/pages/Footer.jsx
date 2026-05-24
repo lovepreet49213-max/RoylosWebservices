@@ -20,13 +20,13 @@ export default function Footer() {
           {/* LOGO + ABOUT */}
           <div>
             <Link to="/">
-              <img src="/pls.png" alt="logo" className="h-16 mb-1" />
+              <img src="/footerlogo.png" alt="logo" className="h-16 mb-2 " />
             </Link>
 
-            <p className="text-sm leading-relaxed">
-              Demo Company is a full-service digital marketing agency providing
-              SEO, Google Ads, social media marketing, and website/app development
-              to help businesses grow with smart, creative strategies.
+            <p className="text-sm leading-relaxed px-1">
+              ROYLOS Company is a full-service digital marketing agency providing
+              SEO, Google Ads, social media marketing, and website/app development.
+              
             </p>
           </div>
 
@@ -58,10 +58,10 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4">Get In Touch</h4>
 
             <a
-              href="mailto:demo123@gmail.com"
+              href="mailto:roylosinfo@gmail.com"
               className="text-sm mb-2 flex items-center gap-2 hover:text-white transition"
             >
-              <Mail size={16} /> demo123@gmail.com
+              <Mail size={16} /> roylosinfo@gmail.com
             </a>
 
             <a
@@ -79,7 +79,7 @@ export default function Footer() {
             <div className="flex gap-3 mt-3">
 
               <a
-                href="https://www.facebook.com/"
+                href="https://www.facebook.com/profile.php?id=61590252575966"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-full bg-[#1877F2]/10 hover:bg-[#1877F2]/20 hover:scale-110 transition"
@@ -106,7 +106,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/royloswebservices?igsh=MXV2MzFqdDMzdnprNQ=="
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-full bg-pink-100 hover:bg-pink-200 hover:scale-110 transition"
@@ -124,7 +124,7 @@ export default function Footer() {
 
         {/* BOTTOM */}
         <div className="py-6 text-center text-sm text-gray-500">
-          © {new Date().getFullYear()} Demo Company. All rights reserved.
+          © {new Date().getFullYear()} ROYLOS Web Services. All rights reserved.
         </div>
 
       </div>

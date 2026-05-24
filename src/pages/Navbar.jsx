@@ -42,7 +42,7 @@ export default function Navbar() {
 
         {/* LOGO */}
         <Link to="/">
-          <img src="/pds.png" alt="logo" className="h-14" />
+          <img src="/logonav.png" alt="logo" className="h-14" />
         </Link>
 
         {/* DESKTOP MENU */}
@@ -76,7 +76,7 @@ export default function Navbar() {
           {/* SOCIAL */}
           <div className="flex gap-3">
 
-            <a href="https://www.facebook.com/" target="_blank" rel="noreferrer"
+            <a href="https://www.facebook.com/profile.php?id=61590252575966" target="_blank" rel="noreferrer"
               className="p-2 rounded-full bg-blue-100 hover:bg-blue-200 hover:scale-110 transition">
               <Facebook className="text-[#1877F2]" size={18} />
             </a>
@@ -86,7 +86,7 @@ export default function Navbar() {
               <Twitter className="text-[#1DA1F2]" size={18} />
             </a>
 
-            <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"
+            <a href="https://www.instagram.com/royloswebservices?igsh=MXV2MzFqdDMzdnprNQ==" target="_blank" rel="noreferrer"
               className="p-2 rounded-full bg-pink-100 hover:bg-pink-200 hover:scale-110 transition">
               <Instagram className="text-pink-500" size={18} />
             </a>
