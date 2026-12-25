@@ -58,10 +58,10 @@ export default function Footer() {
             <h4 className="text-white font-semibold mb-4">Get In Touch</h4>
 
             <a
-              href="mailto:roylosinfo@gmail.com"
+              href="mailto:royloswebservices@gmail.com"
               className="text-sm mb-2 flex items-center gap-2 hover:text-white transition"
             >
-              <Mail size={16} /> roylosinfo@gmail.com
+              <Mail size={16} /> royloswebservices@gmail.com
             </a>
 
             <a
